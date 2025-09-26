@@ -1,0 +1,133 @@
+ .treatment-selector-container {
+  display: flex;
+  margin-top: 20px;
+  border: 1px solid #4285F4;
+  border-radius: 8px;
+  text-align: center;
+  width: 850px;
+  height: 300px;
+  content: auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.treatment-selector-container h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.treatment-buttons {
+  display: flex;
+flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.treatment-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: #fff;
+  color: gray;
+  cursor: pointer;
+  font-size: 0.8em;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  min-width: 90px;
+  min-height: 80px;
+  text-align: center;
+}
+
+.treatment-button:hover {
+  background-color: #e9f5ff;
+  color: #4285F4;
+}
+
+.treatment-icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 5px;
+
+}
+
+/* Colores para los botones de tratamiento según el tipo de estado */
+.treatment-button.active, .treatment-button.status-blue:hover {
+  background-color: #007bf0;
+  border-color: #0056b3;
+  color: white;
+}
+
+
+
+.treatment-button.status-green {
+  background-color: #37B77C;
+  color: white;
+  border-color: #4CAF50;
+}
+
+
+
+.treatment-button.status-green:hover {
+  background-color: #37B77C;
+  border-color: #45a049;
+}
+
+.treatment-button.status-red {
+  background-color: #C00202;
+  color: white;
+  border-color: #F44336;
+}
+
+
+
+.treatment-button.status-red:hover {
+  background-color: #C00202;
+  border-color: #da190b;
+}
+
+.treatment-button.status-blue {
+  background-color: #007bf0;
+  border-color: #0056b3;
+  color: white;
+ 
+}
+/*RESPONSIVE*/
+@media(min-width: 390px) and (max-width: 700px){
+  .treatment-selector-container {
+    width: 350px;
+    height: auto;
+  }
+  .treatment-button {
+    min-width: 80px;
+    min-height: 70px;
+    font-size: 0.7em;
+    padding: 6px 8px;
+  }
+  .treatment-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 4px;
+  }
+}
+
+@media(min-width: 701px) and (max-width: 835px){
+  .treatment-selector-container {
+    width: 600px;
+    height: auto;
+  }
+  .treatment-button {
+    min-width: 85px;
+    min-height: 75px;
+    font-size: 0.75em;
+    padding: 7px 9px;
+  }
+  .treatment-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 4px;
+  }
+}

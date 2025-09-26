@@ -1,0 +1,107 @@
+.tooth-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 5px 0;
+}
+
+.tooth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 95px;
+  position: relative;
+  cursor: pointer;
+  border: none;
+  margin-bottom: 5px;
+}
+
+.tooth-image-wrapper {
+  width: 100%;
+  height: 95px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.tooth-image {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+/* Estilos para los placeholders de carga/error */
+.loading-image-placeholder,
+.error-image-placeholder,
+.missing-image-placeholder {
+  font-size: 0.7em;
+  color: #999;
+  text-align: center;
+  padding: 5px;
+}
+
+.error-image-placeholder {
+  color: red;
+}
+
+.dentition-unrecognized-message {
+  font-size: 0.8em;
+  color: #c0392b;
+  text-align: center;
+  padding: 5px;
+  font-weight: bold;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.tooth-number {
+  font-size: 1em;
+  color: #333;
+  border:  solid 1px #4285F4;
+  border-radius: 50%;
+  margin-top: auto;
+  padding: 5px;
+}
+
+
+/* Los otros placeholders vacíos */
+.loading-image-placeholder,
+.svg-missing-placeholder {
+  height: 50px;
+  width: 100%;
+  background-color: #e0e0e0;
+  border: 1px dashed #aaa;
+  box-sizing: border-box;
+}
+
+
+.tooth-selected-group, .tooth-wrapper.is-in-group {
+  border: 2px solid #00bfff;
+  box-shadow: 0 0 8px #00bfff;
+  border-radius: 8px;
+  padding: 2px;
+}
+
+
+
+.tooth-wrapper.is-in-group .tooth-container,
+.tooth-wrapper.is-in-group .tooth-control {
+    border-radius: 0;
+}
+
+/* RESPONSIVE */
+@media(min-width: 390px) and (max-width: 700px){
+.tooth-container {
+  width: 35px;
+  height: 70px;
+}
+.tooth-wrapper{
+  padding: 2px;
+}
+}

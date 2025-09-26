@@ -1,0 +1,111 @@
+.tooth-control {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 4px 0 0 0;
+  position: relative;
+  width: 42px;
+  min-height: 60px;
+  user-select: none;
+}
+
+.tooth-svg {
+  cursor: pointer;
+  margin-bottom: 3px;
+  display: block;
+  border-radius: 50%;
+  overflow: visible;
+}
+
+.tooth-section {
+  fill: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Colores para cada estado */
+.status-realizado,
+.status-realizado .tooth-section,
+.status-realizado .center-circle {
+  fill: #10b981 !important;
+  stroke: #10b981;
+}
+
+.status-pendiente,
+.status-pendiente .tooth-section,
+.status-pendiente .center-circle {
+  fill: #ef4444 !important;
+  stroke: #ef4444;
+}
+
+.status-diagnostico,
+.status-diagnostico .tooth-section,
+.status-diagnostico .center-circle,
+.status-diagnóstico,
+.status-diagnóstico .tooth-section,
+.status-diagnóstico .center-circle {
+  fill: #3b82f6 !important;
+  stroke: #3b82f6;
+}
+
+
+.tooth-section:hover {
+  fill: rgba(100, 116, 139, 0.1);
+  stroke: #64748b;
+}
+
+/* Círculo central */
+.center-circle {
+  fill: white;
+  stroke: #94a3b8;
+  stroke-width: 1.5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  pointer-events: auto;
+}
+
+.center-circle:hover {
+  fill: #f8fafc;
+}
+
+/* Número del diente */
+.tooth-number {
+  font-size: 0.85em;
+  font-weight: bold;
+  color: #333;
+  margin-top: 8px;
+  text-align: center;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  border-radius: 50%;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Estilo para el número del diente con estado */
+.tooth-number.has-status {
+  background-color: #4285F4;
+}
+
+/* Nuevo estilo para el modo de selección de área */
+.tooth-control.is-selecting-area .tooth-section {
+  cursor: crosshair;
+}
+
+.tooth-control.is-selecting-area .tooth-section:hover {
+  fill: rgba(0, 123, 255, 0.1);
+  stroke: #007bff;
+}
+
+.tooth-control.is-selecting-area .center-circle {
+  cursor: crosshair;
+}
+/* Color de las áreas seleccionadas temporalmente */
+.tooth-section.selected-for-treatment {
+  fill: rgba(0, 123, 255, 0.4);
+}

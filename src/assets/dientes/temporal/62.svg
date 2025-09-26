@@ -1,0 +1,15 @@
+<svg width="32" height="94" viewBox="0 0 32 94" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M27.5968 65.9919C25.2571 62.1381 23.1534 60.0912 18.3321 58.8939C14.4097 57.9201 7.18119 59.3012 5.32647 62.0027C1.59028 67.4448 -1.1355 85.0293 0.470295 90.031C1.75418 94.0308 8.58867 94.1033 13.0986 93.7606C17.6782 93.4128 22.3729 91.7595 26.0488 90.0117C34.2079 86.1324 31.8919 73.0657 27.5968 65.9919Z" fill="url(#paint0_radial_1466_42040)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8.32438 28.6936C7.1643 39.3567 6.36512 51.0563 5.51884 61.8443C9.33456 60.8462 10.3686 58.9505 15.8557 59.1735C21.0526 59.3848 23.0013 61.8489 25.1582 62.7138C25.2884 60.9669 24.4141 56.6757 24.1965 54.5273C22.5907 38.6798 24.69 30.2107 20.7824 12.9108C20.2372 10.4962 17.6506 0.347139 15.7558 0.0184437C10.9566 -0.814689 8.52554 26.8455 8.32438 28.6936Z" fill="url(#paint1_linear_1466_42040)"/>
+<defs>
+<radialGradient id="paint0_radial_1466_42040" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(15.7488 76.2356) rotate(90) scale(17.6536 15.7488)">
+<stop stop-color="#F3F3F3"/>
+<stop offset="1" stop-color="#D2D2D2"/>
+</radialGradient>
+<linearGradient id="paint1_linear_1466_42040" x1="20.6803" y1="61.8268" x2="10.01" y2="0.886841" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CFCFCF"/>
+<stop offset="0.14902" stop-color="#E1E1E1"/>
+<stop offset="1" stop-color="#F4F4F4"/>
+</linearGradient>
+</defs>
+</svg>
